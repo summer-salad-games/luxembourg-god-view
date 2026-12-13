@@ -1,0 +1,42 @@
+:root {
+  font-family: 'Inter Variable', Inter, system-ui, sans-serif;
+  color: #1b2b26;
+  background: #f8faf8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+button { font: inherit; }
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid #197052;
+  outline-offset: 3px;
+}
+
+.standalone-notice {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100dvh;
+  place-items: center;
+  margin: 0;
+  padding: 28px;
+  text-align: center;
+}
+
+.standalone-notice h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.55rem, 6vw, 2.2rem);
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+}
+
+.standalone-notice p {
+  max-width: 24rem;
+  margin: 0 auto;
+  color: #4d6258;
+  line-height: 1.6;
+}
